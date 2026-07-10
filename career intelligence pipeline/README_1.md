@@ -25,9 +25,9 @@ JSON output (50+ fields per job)
      ↓
 Make.com (HTTP → Iterator → Google Sheets)
      ↓
-Python (pandas) — data cleaning
+Python (pandas)  data cleaning
      ↓
-Power BI — dashboard and DAX analysis
+Power BI  dashboard and DAX analysis
 ```
 
 ---
@@ -70,12 +70,12 @@ Each job record captures 15 fields:
 
 ## Key Insights — Sample Run (50 Jobs, Europe, May 2026)
 
-- **Business Analyst** is the dominant job title — 18% of all postings
+- **Business Analyst** is the dominant job title  18% of all postings
 - **Paris and London** concentrate 34% of all opportunities
-- **60% of postings** include a named recruiter — enabling direct outreach
-- **86% Easy Apply** — low friction to apply
+- **60% of postings** include a named recruiter  enabling direct outreach
+- **86% Easy Apply**  low friction to apply
 - **94% Full-time** contracts
-- **12 postings** still in the "first 25 applicants" window — low competition
+- **12 postings** still in the "first 25 applicants" window  low competition
 
 ---
 
@@ -120,10 +120,10 @@ Median Applicants = MEDIAN(JOBTracker[Applicants Count])
 
 The raw data from Apify requires cleaning before analysis:
 
-- **Location standardisation** — 36 raw location values consolidated into clean city names
-- **Applicants Count** — extracted numeric value from text ("146 applicants" → 146, "Over 200" → 200, "Be among the first 25" → 25)
-- **Contract Type** — fixed split column issue from CSV export
-- **Date Added** — converted to proper date format
+- **Location standardisation**  36 raw location values consolidated into clean city names
+- **Applicants Count**  extracted numeric value from text ("146 applicants" → 146, "Over 200" → 200, "Be among the first 25" → 25)
+- **Contract Type**  fixed split column issue from CSV export
+- **Date Added**  converted to proper date format
 
 ```python
 import pandas as pd
